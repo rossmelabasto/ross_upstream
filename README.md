@@ -16,6 +16,5 @@ What I send back to the open source projects I use, and the forks I maintain.
 |---|---|---|
 | [ross_keyboard](https://github.com/rossmelabasto/ross_keyboard) | [Re:TUI Keys](https://github.com/DvilSpawn/Re-TUI-Keys), MIT | Text aliases, emoji search by name, larger language packs, a language picker on the space bar, profile backup with learned words |
 | [ross_fisheye](https://github.com/rossmelabasto/ross_fisheye) | woomer, MIT | A fisheye lens for the screen magnifier, and correct scaling with fractional scaling and several monitors |
-| ross_selflix (not public) | [jellyfin-android](https://github.com/jellyfin/jellyfin-android), GPL-2.0 | Offline episodes that rotate, with progress and subtitles kept without a connection |
 
 Most of this code was written with Claude Code. I decide what to change, test it on my own devices and answer for it in review.
