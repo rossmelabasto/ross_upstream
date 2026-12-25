@@ -8,6 +8,7 @@ What I send back to the open source projects I use, and the forks I maintain.
 |---|---|---|
 | [Re:TUI Keys](https://github.com/DvilSpawn/Re-TUI-Keys) | Suggest words from language packs without typing their accents | [#5](https://github.com/DvilSpawn/Re-TUI-Keys/pull/5), in review |
 | [Mousedroid](https://github.com/darusc/Mousedroid) | Compile the server with current asio releases | [#55](https://github.com/darusc/Mousedroid/pull/55), in review |
+| [niri](https://github.com/niri-wm/niri) | Issue: dragging a maximized window in the overview drops its maximized state | [#4956](https://github.com/niri-wm/niri/issues/4956), open |
 
 ## Forks
 
